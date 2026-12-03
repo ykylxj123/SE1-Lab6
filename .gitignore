@@ -4,3 +4,8 @@ app.exe
 *.txt
 check_const
 check_compare
+
+# сгенерированная документация Doxygen (html, latex)
+html/
+latex/
+doxygen_warnings.log

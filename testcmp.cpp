@@ -1,6 +1,6 @@
 #include <iostream>
 
-#include "mycomplex.h"
+#include "complex.h"
 
 using namespace std;
 
