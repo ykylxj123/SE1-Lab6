@@ -1026,7 +1026,7 @@ WARN_LOGFILE           =
 # spaces. See also FILE_PATTERNS and EXTENSION_MAPPING
 # Note: If this tag is empty the current directory is searched.
 
-INPUT                = C:/Users/Lenovo/Desktop/git/lab7/RepoC
+INPUT                = .
 
 # This tag can be used to specify the character encoding of the source files
 # that Doxygen parses. Internally Doxygen uses the UTF-8 encoding. Doxygen uses
@@ -1130,7 +1130,7 @@ RECURSIVE            = YES
 # Note that relative paths are relative to the directory from which Doxygen is
 # run.
 
-EXCLUDE              = C:/Users/Lenovo/Desktop/git/lab7/RepoC/testcmp.cpp C:/Users/Lenovo/Desktop/git/lab7/RepoC/check_const.cpp C:/Users/Lenovo/Desktop/git/lab7/RepoC/check_compare.cpp
+EXCLUDE              = testcmp.cpp check_const.cpp check_compare.cpp
 
 # The EXCLUDE_SYMLINKS tag can be used to select whether or not files or
 # directories that are symbolic links (a Unix file system feature) are excluded
