@@ -1,24 +1,25 @@
 # Makefile для программы «Комплексное число»
+# Исполняемый файл - в bin/, объектные файлы - в bin/obj/
 CC = g++
 CCFLAGS = -std=c++17 -Wall -Wextra -g
 LD = g++
 LDFLAGS =
 
-PROG = prog.exe
-OBJ = testcmp.o complex.o
+PROG = bin/prog.exe
+OBJDIR = bin/obj
+OBJ = $(OBJDIR)/testcmp.o $(OBJDIR)/complex.o
 
 .PHONY: all clean
 
 all: $(PROG)
 
 $(PROG): $(OBJ)
+	mkdir -p bin
 	$(LD) $(LDFLAGS) -o $(PROG) $(OBJ)
 
-testcmp.o: testcmp.cpp complex.h
-	$(CC) $(CCFLAGS) -c testcmp.cpp
-
-complex.o: complex.cpp complex.h
-	$(CC) $(CCFLAGS) -c complex.cpp
+$(OBJDIR)/%.o: %.cpp complex.h
+	mkdir -p $(OBJDIR)
+	$(CC) $(CCFLAGS) -c $< -o $@
 
 clean:
-	rm -f *.o $(PROG)
+	rm -rf bin
