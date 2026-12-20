@@ -9,3 +9,7 @@ check_compare
 html/
 latex/
 doxygen_warnings.log
+
+# артефакты сборки (утилита make)
+*.o
+bin/
